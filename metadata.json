@@ -1,0 +1,6 @@
+{
+  "name": "OIBSIP Data Analytics Studio",
+  "description": "Interactive Data Analytics internship workbench for Oasis Infobyte SIP tasks with live EDA, ML labs, checklist tracking, and GitHub notebook exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
